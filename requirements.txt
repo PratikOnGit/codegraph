@@ -1,0 +1,6 @@
+chromadb
+sentence-transformers
+langchain-groq
+python-dotenv
+rich
+typer
